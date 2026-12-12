@@ -1,0 +1,21 @@
+Venicius' Portfolio - fixes and ideas
+
+	To-do:
+// Adicionar um novo favicon - 20 min
+// Aprimorar a segunda parte da seção about - 18 min
+// Melhorar a seção contact - 20 min
+Adicionar CV no header - 30 min
+// Adicionar novos metadados - 20 min
+// Fazer com que o theme e o language torne-se persistente (localStorage) - 20 min
+// Adicionar uma nova fonte - 20 min
+IMPORTANTE! Aprender a fazer issues no GitHub, em vez de depender deste arquivo txt
+
+	Done:
+Remover isso import SetTheme from "@/components/SetTheme";
+Adicionar #home no ínicio para a navegação para lá funcionar
+Adicionar uma rolagem suave entre as seções - 5 min
+ProjectDetails.tsx -> Remover o hardcoded "Fechar" - 5 min
+Corrigir os links do projeto YouZen - 4 min
+Colocar cursor-poiter no hamburger - 1 min
+SetLanguage.tsx -> Ajustar o espaço entre os botões (flex gap-2) - 3 min
+
