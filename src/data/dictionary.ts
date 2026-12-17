@@ -134,6 +134,13 @@ export const projectDictionary = {
       demoLink: "https://youzen.vercel.app/",
       repoLink: "https://github.com/venicius8/youzen",
     },
+    project2: {
+      title: "LangMachine",
+      description:
+        "LangMachine is an offline-first API. It ensures data persistence—managing users, sessions, and chat history via PostgreSQL, while delivering intelligent tutoring through a locally run Ollama model, guaranteeing privacy and uninterrupted learning.",
+      demoLink: "",
+      repoLink: "https://github.com/venicius8/langmachine",
+    },
   },
   es: {
     project1: {
@@ -143,6 +150,13 @@ export const projectDictionary = {
       demoLink: "https://youzen.vercel.app/",
       repoLink: "https://github.com/venicius8/youzen",
     },
+    project2: {
+      title: "LangMachine",
+      description:
+        "LangMachine es una API offline-first. Garantiza la persistencia de datos, gestionando usuarios, sesiones e historial de chat a través de PostgreSQL, mientras ofrece tutoría inteligente mediante un modelo Ollama ejecutado localmente, asegurando privacidad y aprendizaje ininterrumpido.",
+      demoLink: "",
+      repoLink: "https://github.com/venicius8/langmachine",
+    },
   },
   pt: {
     project1: {
@@ -151,6 +165,13 @@ export const projectDictionary = {
         "Um aplicativo de bem-estar e meditação criado com Next.js, Tailwind e TypeScript. Explore práticas guiadas de respiração, paisagens sonoras relaxantes, citações inspiradoras, um diário de gratidão e muito mais — tudo o que você precisa para encontrar equilíbrio e paz no seu dia a dia.",
       demoLink: "https://youzen.vercel.app/",
       repoLink: "https://github.com/venicius8/youzen",
+    },
+    project2: {
+      title: "LangMachine",
+      description:
+        "LangMachine é uma API offline-first. Garante a persistência de dados—gerenciando usuários, sessões e histórico de chat via PostgreSQL, enquanto oferece tutoria inteligente por meio de um modelo Ollama executado localmente, garantindo privacidade e aprendizado ininterrupto.",
+      demoLink: "",
+      repoLink: "https://github.com/venicius8/langmachine",
     },
   },
 } as const;

@@ -102,6 +102,13 @@ export default function Home() {
           repoLink={tProjects.project1.repoLink}
           imagePreview="/projects/youzen.png"
         />
+
+        <ProjectComponent
+          projectTitle={tProjects.project2.title}
+          description={tProjects.project2.description}
+          repoLink={tProjects.project2.repoLink}
+          imagePreview="/projects/langmachine.png"
+        />
       </section>
 
       <section className="py-24" id="contact">
