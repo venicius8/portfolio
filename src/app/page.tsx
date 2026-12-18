@@ -93,7 +93,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-24" id="projects">
+      <section className="py-24 flex flex-col gap-15" id="projects">
         <PT>{t.projects.sectionTitle}</PT>
         <ProjectComponent
           projectTitle={tProjects.project1.title}
